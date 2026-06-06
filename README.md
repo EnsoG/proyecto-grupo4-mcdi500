@@ -34,3 +34,14 @@ al análisis predictivo de diabetes sobre el Pima Indians Diabetes Database.
 | `.gitignore` | Archivos excluidos del repositorio |
 
 ---
+
+## Reproducción del entorno
+
+```bash
+git clone 
+cd proyecto-grupo4-mcdi500
+python -m venv venv
+source venv/bin/activate       # Windows: venv\Scripts\activate
+pip install -r requirements.txt
+jupyter notebook
+```
